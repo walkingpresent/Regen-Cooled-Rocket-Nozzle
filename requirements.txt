@@ -1,0 +1,7 @@
+cea==3.3.4
+CoolProp==8.1.0
+numpy==2.5.5
+pygasflow==1.4.1
+scipy==1.18.1
+streamlit==1.68.0
+gi
